@@ -1,0 +1,12 @@
+class Rectangale {
+    double getArea(double length,double width){
+        return length * width;
+
+    }
+}
+public class Main {
+    public static void main(String[]args){
+        Rectangale rect = new Rectangale();
+        System.out.println("Area:" + rect.getArea(4.5, 2.0));
+    }
+}
